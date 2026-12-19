@@ -1,0 +1,2 @@
+# VanHooks headers (.vh) are C++, not Verilog
+*.vh linguist-language=C++
