@@ -15,8 +15,8 @@ x86, x64 and ARM64. It installs hooks through one API that returns `std::expecte
 itself when its handle goes out of scope. It is built for reverse engineers, mod and tooling authors,
 middleware developers and security researchers.
 
-It ships as prebuilt static libraries and public headers. The Zydis disassembler is compiled in, so there
-is no separate dependency.
+It ships as prebuilt static libraries and public headers. Its disassembler is
+[Halo](https://github.com/TsyVM/Halo), TeamVanilla's own, and it is built in, so there is no separate dependency.
 
 ## Quick start
 
@@ -200,4 +200,5 @@ rest with you.
 
 The headers and prebuilt libraries are MIT. See [LICENSE](LICENSE). The full source is available under a
 separate commercial licence; contact [TeamVanilla](https://teamvanilla.dev/about.html) or ask on
-[Discord](https://discord.gg/SjUA2rJz4c). Zydis, compiled in, keeps its own MIT licence.
+[Discord](https://discord.gg/SjUA2rJz4c). The library files in `lib/` are the 2026-11-03
+build, which still contains Zydis; Zydis keeps its own MIT licence.
